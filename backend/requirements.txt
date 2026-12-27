@@ -1,0 +1,41 @@
+
+# FastAPI Backend
+fastapi
+uvicorn[standard]
+python-multipart
+
+# Configuration and Validation
+pydantic
+pydantic-settings
+python-dotenv
+email-validator
+
+# Database
+sqlalchemy[asyncio]
+asyncpg
+alembic
+
+# AI / LLM
+langchain
+langchain-core
+langchain-groq
+langgraph
+langsmith
+
+# HTTP Client and Reliability
+httpx
+tenacity
+
+# Authentication and Security
+python-jose[cryptography]
+PyJWT
+passlib[bcrypt]
+bcrypt
+
+# Date and Time
+pytz
+
+# Testing
+pytest
+pytest-asyncio
+pytest-cov
