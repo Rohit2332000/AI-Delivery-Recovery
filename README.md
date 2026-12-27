@@ -2,6 +2,17 @@
 
 An AI-powered delivery recovery platform that helps logistics teams resolve failed delivery attempts (NDRs) through intelligent customer conversations, automated recovery workflows, and TMS integration.
 
+## Live Demo
+
+- **Main application:** https://ai-delivery-recovery.vercel.app/
+- **Customer chat:** https://ai-delivery-recovery.vercel.app/cha
+
+## Project in 3 Lines
+
+- **What it does:** Helps logistics teams recover failed deliveries by understanding customer replies, collecting required details, and initiating eligible delivery recovery actions.
+- **How it is built:** Python, FastAPI, LangGraph, Groq, PostgreSQL (Neon), and a React/Vite frontend, integrated with a Transport Management System (TMS).
+- **What comes next:** Complete production end-to-end validation, strengthen background polling and multi-instance reliability, and expand automated multilingual workflow evaluation.
+
 The system uses **LangGraph, FastAPI, PostgreSQL, and LLM-powered intent detection** to understand customer responses, collect missing information, validate recovery requests, and execute eligible actions.
 
 ## 1. Problem Statement
@@ -323,8 +334,8 @@ The following application endpoints are implemented in the backend:
 | GET | `/api/shipments/{awb}` | Retrieve shipment |
 | GET | `/api/shipments/{awb}/timeline` | Shipment timeline |
 | GET | `/api/shipments/id/{shipment_id}` | Retrieve shipment by ID |
-| GET | `/api/eval/conversations` | Evaluation conversations |
-| GET | `/api/eval/conversations/{conversation_id}/messages` | Evaluation messages |
+| POST | `/api/eval/conversations` | Start an evaluation conversation using an AWB and TMS API key |
+| POST | `/api/eval/conversations/{conversation_id}/messages` | Send a customer message in an evaluation conversation |
 
 Evaluation endpoints are conditional on `EVAL_ENABLED`.
 
