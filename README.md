@@ -5,7 +5,7 @@ An AI-powered delivery recovery platform that helps logistics teams resolve fail
 ## Live Demo
 
 - **Main application:** https://ai-delivery-recovery.vercel.app/
-- **Customer chat:** https://ai-delivery-recovery.vercel.app/cha
+- **Customer chat:** https://ai-delivery-recovery.vercel.app/chat
 
 ## Project in 3 Lines
 
