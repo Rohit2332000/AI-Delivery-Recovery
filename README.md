@@ -142,6 +142,8 @@ PostgreSQL
 Operations Dashboard
 ```
 
+![AI Delivery Recovery Architecture](./AI%20Delivery%20Recovery%20Architecture.png)
+
 ## 5. Project Structure
 
 ```text
